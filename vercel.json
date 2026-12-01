@@ -258,6 +258,46 @@
       "permanent": true
     },
     {
+      "source": "/parcel-lebaran-harga-50rb",
+      "destination": "/blog/parcel-lebaran-harga-50rb",
+      "permanent": true
+    },
+    {
+      "source": "/parcel-lebaran-harga-50rb.html",
+      "destination": "/blog/parcel-lebaran-harga-50rb",
+      "permanent": true
+    },
+    {
+      "source": "/isi-parcel-lebaran-50-ribu",
+      "destination": "/blog/isi-parcel-lebaran-50-ribu",
+      "permanent": true
+    },
+    {
+      "source": "/isi-parcel-lebaran-50-ribu.html",
+      "destination": "/blog/isi-parcel-lebaran-50-ribu",
+      "permanent": true
+    },
+    {
+      "source": "/cara-memilih-parcel-lebaran-murah-50-ribu",
+      "destination": "/blog/cara-memilih-parcel-lebaran-murah-50-ribu",
+      "permanent": true
+    },
+    {
+      "source": "/cara-memilih-parcel-lebaran-murah-50-ribu.html",
+      "destination": "/blog/cara-memilih-parcel-lebaran-murah-50-ribu",
+      "permanent": true
+    },
+    {
+      "source": "/parcel-lebaran-50rb-untuk-keluarga-dan-teman",
+      "destination": "/blog/parcel-lebaran-50rb-untuk-keluarga-dan-teman",
+      "permanent": true
+    },
+    {
+      "source": "/parcel-lebaran-50rb-untuk-keluarga-dan-teman.html",
+      "destination": "/blog/parcel-lebaran-50rb-untuk-keluarga-dan-teman",
+      "permanent": true
+    },
+    {
       "source": "/blog/:slug.html",
       "destination": "/blog/:slug",
       "permanent": true
