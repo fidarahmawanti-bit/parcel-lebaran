@@ -76,13 +76,13 @@
 
   <!-- Core Stylesheets: Loaded directly to guarantee Zero Layout Shift (CLS = 0) and eliminate forced reflow -->
   <link rel="stylesheet" href="assets/css/bootstrap.min.css">
-  <link rel="stylesheet" href="assets/css/style.min.css?v=20261201g">
+  <link rel="stylesheet" href="assets/css/style.min.css?v=20261201h">
   <link rel="stylesheet" href="assets/css/bootstrap-icons.min.css">
 
   <!-- Critical Quick View Modal Styling -->
   <style id="quickview-critical-css">
     .product-quickview-modal { z-index: 1060 !important; }
-    .product-quickview-modal.show { display: flex !important; align-items: center !important; justify-content: center !important; padding: 16px !important; background: rgba(15, 35, 55, 0.45) !important; backdrop-filter: blur(8px) !important; -webkit-backdrop-filter: blur(8px) !important; } .product-quickview-modal .modal-dialog { width: 100% !important; max-width: 780px !important; margin: auto !important; padding: 0 !important; }
+    .product-quickview-modal.show { display: flex !important; align-items: center !important; justify-content: center !important; padding: 16px !important; background: rgba(15, 35, 55, 0.45) !important; min-height: 100vh !important; backdrop-filter: blur(8px) !important; -webkit-backdrop-filter: blur(8px) !important; } .product-quickview-modal .modal-dialog { width: 100% !important; max-width: 780px !important; margin: 0 auto !important; min-height: 0 !important; padding: 0 !important; }
     .product-quickview-modal .modal-content { border: none !important; border-radius: 20px !important; box-shadow: 0 25px 60px rgba(21, 59, 91, 0.25) !important; background: #ffffff !important; position: relative !important; overflow: hidden !important; }
     .product-quickview-modal .modal-body { padding: 2rem !important; }
     @media (max-width: 575.98px) { .product-quickview-modal .modal-body { padding: 1.25rem !important; } }
@@ -1326,7 +1326,7 @@
 
   <!-- ==================== QUICK VIEW MODAL (Sesuai Referensi Gambar Pengguna) ==================== -->
   <div class="modal fade product-quickview-modal" id="productQuickViewModal" style="display: none;" tabindex="-1" aria-labelledby="quickViewTitle" aria-hidden="true" style="display: none;">
-    <div class="modal-dialog modal-dialog-centered" style="max-width: 760px; margin: 1.75rem auto;">
+    <div class="modal-dialog modal-dialog-centered" style="max-width: 780px; margin: 0 auto;">
       <div class="modal-content border-0" style="border-radius: 20px; overflow: hidden; background: #ffffff;">
         <button type="button" class="btn-close quickview-close-btn" data-bs-dismiss="modal" aria-label="Tutup" style="position: absolute; top: 14px; right: 14px; z-index: 30; background-color: #f1f5f9; border-radius: 50%; padding: 8px; border: none;"></button>
         <div class="modal-body p-4 p-md-5">
