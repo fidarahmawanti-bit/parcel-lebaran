@@ -6698,22 +6698,42 @@ textarea.form-control {
    Quick View Modal (Sesuai Referensi Gambar Pengguna & Tema Biru Website)
    ========================================================================== */
 .product-quickview-modal {
-  z-index: 1060;
+  z-index: 1060 !important;
+}
+
+.product-quickview-modal.show {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  padding: 16px !important;
+  background: rgba(15, 35, 55, 0.45) !important;
+  backdrop-filter: blur(8px) !important;
+  -webkit-backdrop-filter: blur(8px) !important;
+}
+
+.modal-backdrop.show {
+  backdrop-filter: blur(8px) !important;
+  -webkit-backdrop-filter: blur(8px) !important;
+  background-color: rgba(15, 35, 55, 0.5) !important;
+  opacity: 1 !important;
 }
 
 .product-quickview-modal .modal-dialog {
-  max-width: 760px;
-  margin: 1.75rem auto;
-  padding: 0 12px;
+  width: 100% !important;
+  max-width: 780px !important;
+  margin: auto !important;
+  padding: 0 !important;
 }
 
 .product-quickview-modal .modal-content {
   border: none;
   border-radius: 20px;
-  box-shadow: 0 25px 60px rgba(21, 59, 91, 0.22);
+  box-shadow: 0 25px 60px rgba(21, 59, 91, 0.28);
   background-color: #ffffff;
   position: relative;
-  overflow: hidden;
+  overflow-x: hidden;
+  overflow-y: auto;
+  max-height: calc(100vh - 32px);
 }
 
 .product-quickview-modal .modal-body {

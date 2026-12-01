@@ -76,13 +76,13 @@
 
   <!-- Core Stylesheets: Loaded directly to guarantee Zero Layout Shift (CLS = 0) and eliminate forced reflow -->
   <link rel="stylesheet" href="assets/css/bootstrap.min.css">
-  <link rel="stylesheet" href="assets/css/style.min.css?v=20261201c">
+  <link rel="stylesheet" href="assets/css/style.min.css?v=20261201g">
   <link rel="stylesheet" href="assets/css/bootstrap-icons.min.css">
 
   <!-- Critical Quick View Modal Styling -->
   <style id="quickview-critical-css">
     .product-quickview-modal { z-index: 1060 !important; }
-    .product-quickview-modal .modal-dialog { max-width: 760px !important; margin: 1.75rem auto !important; padding: 0 12px !important; }
+    .product-quickview-modal.show { display: flex !important; align-items: center !important; justify-content: center !important; padding: 16px !important; background: rgba(15, 35, 55, 0.45) !important; backdrop-filter: blur(8px) !important; -webkit-backdrop-filter: blur(8px) !important; } .product-quickview-modal .modal-dialog { width: 100% !important; max-width: 780px !important; margin: auto !important; padding: 0 !important; }
     .product-quickview-modal .modal-content { border: none !important; border-radius: 20px !important; box-shadow: 0 25px 60px rgba(21, 59, 91, 0.25) !important; background: #ffffff !important; position: relative !important; overflow: hidden !important; }
     .product-quickview-modal .modal-body { padding: 2rem !important; }
     @media (max-width: 575.98px) { .product-quickview-modal .modal-body { padding: 1.25rem !important; } }
