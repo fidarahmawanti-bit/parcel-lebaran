@@ -8820,3 +8820,168 @@ main {
   padding: 11px 24px !important;
   font-size: 0.92rem !important;
 }
+
+/* 5. PAKET.HTML CARD-V3 ALIAS LAYOUT (Proportional & Zero Overlap) */
+.card-v3-header {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 8px !important;
+  margin-bottom: 0.85rem !important;
+}
+
+.card-v3-badge {
+  display: inline-flex !important;
+  align-items: center !important;
+  padding: 4px 12px !important;
+  border-radius: 50px !important;
+  font-size: 0.72rem !important;
+  font-weight: 800 !important;
+  letter-spacing: 0.06em !important;
+  text-transform: uppercase !important;
+  border: 1px solid #E2D9CC !important;
+}
+
+.card-v3-img-wrap {
+  position: relative !important;
+  width: 100% !important;
+  height: 230px !important;
+  background-color: #FFFFFF !important;
+  border-radius: 14px !important;
+  overflow: hidden !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  border: 1px solid #EDE8DE !important;
+  margin-bottom: 0.75rem !important;
+  padding: 6px !important;
+  cursor: pointer !important;
+}
+
+.card-v3-img-wrap picture {
+  width: 100% !important;
+  height: 100% !important;
+  display: block !important;
+}
+
+.card-v3-overlay {
+  position: absolute !important;
+  inset: 0 !important;
+  display: flex !important;
+  align-items: flex-end !important;
+  justify-content: center !important;
+  padding-bottom: 14px !important;
+  background: linear-gradient(to top, rgba(21, 59, 91, 0.22), transparent 55%) !important;
+  opacity: 0 !important;
+  transition: opacity 0.25s ease !important;
+  pointer-events: none !important;
+}
+
+.package-card-v3:hover .card-v3-overlay,
+.card-v3-img-wrap:hover .card-v3-overlay {
+  opacity: 1 !important;
+}
+
+.card-v3-quickview-pill {
+  background: rgba(255, 255, 255, 0.96) !important;
+  color: #153B5B !important;
+  border: 1px solid #D8D2C5 !important;
+  padding: 6px 16px !important;
+  border-radius: 50px !important;
+  font-size: 0.8rem !important;
+  font-weight: 700 !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 6px !important;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.15) !important;
+}
+
+.card-v3-dots {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 6px !important;
+  margin: 0 auto 0.75rem !important;
+}
+
+.card-v3-dot {
+  width: 7px !important;
+  height: 7px !important;
+  border-radius: 50% !important;
+  background: #D9D2C5 !important;
+  display: inline-block !important;
+}
+
+.card-v3-dot.active {
+  background: #153B5B !important;
+  width: 18px !important;
+  border-radius: 50px !important;
+}
+
+.card-v3-body {
+  display: flex !important;
+  flex-direction: column !important;
+  flex: 1 1 auto !important;
+}
+
+.card-v3-rating {
+  display: flex !important;
+  align-items: center !important;
+  gap: 6px !important;
+  font-size: 0.86rem !important;
+  margin-bottom: 1rem !important;
+}
+
+.card-v3-rating i {
+  color: #F59E0B !important;
+  font-size: 0.92rem !important;
+}
+
+.card-v3-rating .rating-num {
+  font-weight: 700 !important;
+  color: #153B5B !important;
+}
+
+.card-v3-rating .rating-count {
+  color: #8C9CA8 !important;
+  font-size: 0.8rem !important;
+}
+
+.card-v3-footer {
+  margin-top: auto !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 12px !important;
+  padding-top: 1rem !important;
+  border-top: 1px dashed #E2D9CC !important;
+  flex-wrap: wrap !important;
+}
+
+.card-v3-price-box {
+  display: flex !important;
+  flex-direction: column !important;
+}
+
+.card-v3-price-label {
+  font-size: 0.68rem !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.06em !important;
+  color: #7A8B98 !important;
+  font-weight: 600 !important;
+}
+
+.card-v3-price {
+  font-size: 1.25rem !important;
+  font-weight: 800 !important;
+  color: #153B5B !important;
+  line-height: 1.15 !important;
+  white-space: nowrap !important;
+}
+
+.card-v3-action-btns {
+  display: flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  flex-wrap: nowrap !important;
+}
