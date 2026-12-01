@@ -89,11 +89,23 @@
     .product-quickview-modal {
       z-index: 1060 !important;
     }
+    .product-quickview-modal.show {
+      display: flex !important;
+      align-items: center !important;
+      justify-content: center !important;
+      padding: 16px !important;
+      min-height: 100vh !important;
+      background: rgba(15, 35, 55, 0.45) !important;
+      backdrop-filter: blur(8px) !important;
+      -webkit-backdrop-filter: blur(8px) !important;
+    }
 
     .product-quickview-modal .modal-dialog {
-      max-width: 760px !important;
-      margin: 1.75rem auto !important;
-      padding: 0 12px !important;
+      width: 100% !important;
+      max-width: 780px !important;
+      margin: 0 auto !important;
+      min-height: 0 !important;
+      padding: 0 !important;
     }
 
     .product-quickview-modal .modal-content {
