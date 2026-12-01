@@ -298,6 +298,46 @@
       "permanent": true
     },
     {
+      "source": "/parcel-lebaran-jakarta",
+      "destination": "/blog/parcel-lebaran-jakarta",
+      "permanent": true
+    },
+    {
+      "source": "/parcel-lebaran-jakarta.html",
+      "destination": "/blog/parcel-lebaran-jakarta",
+      "permanent": true
+    },
+    {
+      "source": "/harga-parcel-lebaran-jakarta",
+      "destination": "/blog/harga-parcel-lebaran-jakarta",
+      "permanent": true
+    },
+    {
+      "source": "/harga-parcel-lebaran-jakarta.html",
+      "destination": "/blog/harga-parcel-lebaran-jakarta",
+      "permanent": true
+    },
+    {
+      "source": "/cara-pesan-parcel-lebaran-jakarta",
+      "destination": "/blog/cara-pesan-parcel-lebaran-jakarta",
+      "permanent": true
+    },
+    {
+      "source": "/cara-pesan-parcel-lebaran-jakarta.html",
+      "destination": "/blog/cara-pesan-parcel-lebaran-jakarta",
+      "permanent": true
+    },
+    {
+      "source": "/parcel-lebaran-jakarta-untuk-perusahaan",
+      "destination": "/blog/parcel-lebaran-jakarta-untuk-perusahaan",
+      "permanent": true
+    },
+    {
+      "source": "/parcel-lebaran-jakarta-untuk-perusahaan.html",
+      "destination": "/blog/parcel-lebaran-jakarta-untuk-perusahaan",
+      "permanent": true
+    },
+    {
       "source": "/blog/:slug.html",
       "destination": "/blog/:slug",
       "permanent": true
