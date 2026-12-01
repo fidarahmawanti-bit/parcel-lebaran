@@ -7227,7 +7227,7 @@ textarea.form-control {
 
 /* Full Width Tabs Below (Dekayu Style) */
 .product-tabs-section {
-  padding: 3.5rem 0 4rem;
+  padding: 2rem 0 2.75rem;
   background-color: #fbfdff;
   border-top: 1px solid #e2e8f0;
 }
@@ -7239,7 +7239,7 @@ textarea.form-control {
   padding-left: 0 !important;
   border-bottom: 2px solid #e2e8f0;
   gap: 1.5rem;
-  margin-bottom: 2rem;
+  margin-bottom: 1.25rem;
 }
 
 @media (min-width: 992px) {
