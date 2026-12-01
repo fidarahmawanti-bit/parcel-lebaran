@@ -282,10 +282,13 @@
     });
   }
 
-  // 7. Ultra-lightweight Vanilla Bootstrap Collapse & Dropdown Replacement (Zero dependency, zero long task)
+  // 7. Ultra-lightweight Vanilla Bootstrap Collapse & Dropdown Replacement (only when Bootstrap JS is not loaded)
   document.addEventListener("click", function (e) {
+    const hasBsCollapse = !!(window.bootstrap && window.bootstrap.Collapse);
+    const hasBsDropdown = !!(window.bootstrap && window.bootstrap.Dropdown);
+
     // A. Collapse Toggle (Navbar toggler & FAQ Accordion)
-    const collapseToggle = e.target.closest('[data-bs-toggle="collapse"]');
+    const collapseToggle = !hasBsCollapse ? e.target.closest('[data-bs-toggle="collapse"]') : null;
     if (collapseToggle) {
       e.preventDefault();
       const selector = collapseToggle.getAttribute("data-bs-target") || collapseToggle.getAttribute("href");
@@ -323,7 +326,7 @@
     }
 
     // B. Dropdown Toggle
-    const dropdownToggle = e.target.closest('[data-bs-toggle="dropdown"]');
+    const dropdownToggle = !hasBsDropdown ? e.target.closest('[data-bs-toggle="dropdown"]') : null;
     if (dropdownToggle) {
       e.preventDefault();
       const parentDropdown = dropdownToggle.closest(".dropdown");
@@ -346,7 +349,7 @@
     }
 
     // C. Click outside dropdown -> Close open dropdowns
-    if (!e.target.closest(".dropdown")) {
+    if (!hasBsDropdown && !e.target.closest(".dropdown")) {
       document.querySelectorAll(".dropdown-menu.show").forEach(function (m) {
         m.classList.remove("show");
         const btn = m.closest(".dropdown") ? m.closest(".dropdown").querySelector('[data-bs-toggle="dropdown"]') : null;
