@@ -7233,9 +7233,21 @@ textarea.form-control {
 }
 
 .product-nav-tabs {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  list-style: none !important;
+  padding-left: 0 !important;
   border-bottom: 2px solid #e2e8f0;
   gap: 1.5rem;
   margin-bottom: 2rem;
+}
+
+@media (min-width: 992px) {
+  .product-gallery-sticky {
+    position: sticky !important;
+    top: 96px !important;
+    z-index: 2;
+  }
 }
 
 .product-nav-tabs .nav-link {

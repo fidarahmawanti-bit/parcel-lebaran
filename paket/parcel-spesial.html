@@ -80,7 +80,7 @@
   </noscript>
 
   <!-- Custom CSS -->
-  <link rel="stylesheet" href="../assets/css/style.min.css?v=1795421633114">
+  <link rel="stylesheet" href="../assets/css/style.min.css?v=20261201e">
 
   <!-- JSON-LD Product & Breadcrumb Schema -->
   <script type="application/ld+json">
@@ -453,24 +453,14 @@
       <div class="container">
 
         <!-- Tabs Navigation -->
-        <ul class="nav product-nav-tabs" id="productDetailTabs" role="tablist">
+                <ul class="nav product-nav-tabs" id="productDetailTabs" role="tablist">
           <li class="nav-item" role="presentation">
             <button class="nav-link active" id="tab-desc-btn" data-bs-toggle="tab" data-bs-target="#tab-desc" type="button" role="tab" aria-controls="tab-desc" aria-selected="true">
-              <i class="bi bi-text-paragraph me-1"></i> Deskripsi Lengkap
+              <i class="bi bi-text-paragraph me-1"></i> Deskripsi
             </button>
           </li>
           <li class="nav-item" role="presentation">
-            <button class="nav-link" id="tab-box-btn" data-bs-toggle="tab" data-bs-target="#tab-box" type="button" role="tab" aria-controls="tab-box" aria-selected="false">
-              <i class="bi bi-box2-heart me-1"></i> Rincian Isi Paket
-            </button>
-          </li>
-          <li class="nav-item" role="presentation">
-            <button class="nav-link" id="tab-spec-btn" data-bs-toggle="tab" data-bs-target="#tab-spec" type="button" role="tab" aria-controls="tab-spec" aria-selected="false">
-              <i class="bi bi-sliders me-1"></i> Spesifikasi &amp; Dimensi
-            </button>
-          </li>
-          <li class="nav-item" role="presentation">
-            <button class="nav-link" id="tab-ship-btn" data-bs-toggle="tab" data-bs-target="#tab-ship" type="button" role="tab" aria-controls="tab-ship" aria-selected="false">
+            <button class="nav-link" id="tab-shipping-btn" data-bs-toggle="tab" data-bs-target="#tab-shipping" type="button" role="tab" aria-controls="tab-shipping" aria-selected="false">
               <i class="bi bi-shield-check me-1"></i> Garansi &amp; Pengiriman
             </button>
           </li>
@@ -512,112 +502,7 @@
             </div>
           </div>
 
-          <!-- Tab 2: Rincian Lengkap Isi Paket -->
-          <div class="tab-pane fade" id="tab-box" role="tabpanel" aria-labelledby="tab-box-btn">
-            <div class="product-tab-card">
-              <h2 class="h4 fw-bold text-navy-900 mb-2">Rincian Lengkap Komponen Isi Paket</h2>
-              <p class="text-muted">Komposisi lengkap sajian hari raya yang manis, gurih, dan menyegarkan dalam satu keranjang hantaran.</p>
-
-              <div class="whats-in-box-grid">
-                <div class="box-item-card">
-                  <div class="box-item-icon"><i class="bi bi-cookie"></i></div>
-                  <div class="box-item-info">
-                    <h4>Nastar Nanas Legit</h4>
-                    <p>Kue kering dengan isian selai nanas segar manis asam legit bertekstur lembut di mulut.</p>
-                    <span class="box-item-weight">Netto: 300 gram</span>
-                  </div>
-                </div>
-
-                <div class="box-item-card">
-                  <div class="box-item-icon"><i class="bi bi-layers"></i></div>
-                  <div class="box-item-info">
-                    <h4>Kastengel Keju Renyah</h4>
-                    <p>Kue keju panggang dengan keju cheddar melimpah yang renyah dan gurih mantap.</p>
-                    <span class="box-item-weight">Netto: 300 gram</span>
-                  </div>
-                </div>
-
-                <div class="box-item-card">
-                  <div class="box-item-icon"><i class="bi bi-snow2"></i></div>
-                  <div class="box-item-info">
-                    <h4>Putri Salju Gula Dingin</h4>
-                    <p>Kue kacang mete bertabur gula salju dingin halus yang lumer lembut seketika di lidah.</p>
-                    <span class="box-item-weight">Netto: 300 gram</span>
-                  </div>
-                </div>
-
-                <div class="box-item-card">
-                  <div class="box-item-icon"><i class="bi bi-archive"></i></div>
-                  <div class="box-item-info">
-                    <h4>Biskuit Aneka Rasa Kaleng</h4>
-                    <p>Biskuit klasik aneka rasa favorit keluarga dalam kemasan kaleng bulat festive Lebaran.</p>
-                    <span class="box-item-weight">Netto: 350 gram</span>
-                  </div>
-                </div>
-
-                <div class="box-item-card">
-                  <div class="box-item-icon"><i class="bi bi-cup-straw"></i></div>
-                  <div class="box-item-info">
-                    <h4>Sirup Manis Segar</h4>
-                    <p>Sirup sari buah cocopandan / jeruk botol kaca segar untuk menjamu sanak famili saat lebaran.</p>
-                    <span class="box-item-weight">Volume: 460 ml</span>
-                  </div>
-                </div>
-
-                <div class="box-item-card">
-                  <div class="box-item-icon"><i class="bi bi-card-text"></i></div>
-                  <div class="box-item-info">
-                    <h4>Kartu Ucapan Lipat &amp; Tile</h4>
-                    <p>Kartu ucapan lipat tebal bernuansa Idulfitri berhias pita satin sky-blue dan kain tile transparan.</p>
-                    <span class="box-item-weight">Free Custom Pesan</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Tab 3: Spesifikasi Kemasan & Dimensi -->
-          <div class="tab-pane fade" id="tab-spec" role="tabpanel" aria-labelledby="tab-spec-btn">
-            <div class="product-tab-card">
-              <h2 class="h4 fw-bold text-navy-900 mb-3">Spesifikasi Kemasan &amp; Detail Teknis</h2>
-              <div class="table-responsive">
-                <table class="table spec-table">
-                  <tbody>
-                    <tr>
-                      <th style="width: 30%;">Tipe Wadah</th>
-                      <td>Keranjang Rotan Alami Anyam Rapi dengan Pegangan Lengkung Halus Pelitur Natural</td>
-                    </tr>
-                    <tr>
-                      <th>Dimensi Parcel</th>
-                      <td>Panjang 36 cm &times; Lebar 24 cm &times; Tinggi 45 cm (susunan bertingkat estetik)</td>
-                    </tr>
-                    <tr>
-                      <th>Berat Total Paket</th>
-                      <td>&plusmn; 3,4 kg</td>
-                    </tr>
-                    <tr>
-                      <th>Bahan Pembungkus</th>
-                      <td>Plastik wrap shrink kedap debu + Kain Tile Transparan Sky-Blue &amp; Pita Satin</td>
-                    </tr>
-                    <tr>
-                      <th>Masa Simpan Produk</th>
-                      <td>Minimal 6 hingga 12 bulan tertera pada segel toples kue dan kemasan kaleng</td>
-                    </tr>
-                    <tr>
-                      <th>Sertifikasi Makanan</th>
-                      <td>100% Halal LPPOM MUI &amp; Berizin Edar Resmi P-IRT / BPOM</td>
-                    </tr>
-                    <tr>
-                      <th>Waktu Persiapan PO</th>
-                      <td>1 hari kerja setelah pembayaran terkonfirmasi</td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
-            </div>
-          </div>
-
-          <!-- Tab 4: Ketentuan Pemesanan, Pengiriman & Garansi -->
+          <!-- Tab 2: Rincian Lengkap Isi Paket --><!-- Tab 4: Ketentuan Pemesanan, Pengiriman & Garansi -->
           <div class="tab-pane fade" id="tab-ship" role="tabpanel" aria-labelledby="tab-ship-btn">
             <div class="product-tab-card">
               <h2 class="h4 fw-bold text-navy-900 mb-3">Kebijakan Pemesanan, Pengiriman &amp; Garansi</h2>
