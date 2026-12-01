@@ -7289,6 +7289,15 @@ textarea.form-control {
   box-shadow: 0 4px 20px rgba(21, 59, 91, 0.04);
 }
 
+.product-tabs-section .tab-content > .tab-pane {
+  display: none !important;
+}
+
+.product-tabs-section .tab-content > .tab-pane.active {
+  display: block !important;
+  opacity: 1 !important;
+}
+
 .whats-in-box-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
