@@ -338,6 +338,46 @@
       "permanent": true
     },
     {
+      "source": "/parcel-lebaran-100-ribu",
+      "destination": "/blog/parcel-lebaran-100-ribu",
+      "permanent": true
+    },
+    {
+      "source": "/parcel-lebaran-100-ribu.html",
+      "destination": "/blog/parcel-lebaran-100-ribu",
+      "permanent": true
+    },
+    {
+      "source": "/ide-isi-parcel-lebaran-100-ribu",
+      "destination": "/blog/ide-isi-parcel-lebaran-100-ribu",
+      "permanent": true
+    },
+    {
+      "source": "/ide-isi-parcel-lebaran-100-ribu.html",
+      "destination": "/blog/ide-isi-parcel-lebaran-100-ribu",
+      "permanent": true
+    },
+    {
+      "source": "/cara-membuat-hampers-lebaran-100-ribu",
+      "destination": "/blog/cara-membuat-hampers-lebaran-100-ribu",
+      "permanent": true
+    },
+    {
+      "source": "/cara-membuat-hampers-lebaran-100-ribu.html",
+      "destination": "/blog/cara-membuat-hampers-lebaran-100-ribu",
+      "permanent": true
+    },
+    {
+      "source": "/tips-memilih-parcel-lebaran-100-ribu",
+      "destination": "/blog/tips-memilih-parcel-lebaran-100-ribu",
+      "permanent": true
+    },
+    {
+      "source": "/tips-memilih-parcel-lebaran-100-ribu.html",
+      "destination": "/blog/tips-memilih-parcel-lebaran-100-ribu",
+      "permanent": true
+    },
+    {
       "source": "/blog/:slug.html",
       "destination": "/blog/:slug",
       "permanent": true
