@@ -378,6 +378,46 @@
       "permanent": true
     },
     {
+      "source": "/parcel-lebaran-murah",
+      "destination": "/blog/parcel-lebaran-murah",
+      "permanent": true
+    },
+    {
+      "source": "/parcel-lebaran-murah.html",
+      "destination": "/blog/parcel-lebaran-murah",
+      "permanent": true
+    },
+    {
+      "source": "/parcel-lebaran-murah-50-ribu-sampai-200-ribu",
+      "destination": "/blog/parcel-lebaran-murah-50-ribu-sampai-200-ribu",
+      "permanent": true
+    },
+    {
+      "source": "/parcel-lebaran-murah-50-ribu-sampai-200-ribu.html",
+      "destination": "/blog/parcel-lebaran-murah-50-ribu-sampai-200-ribu",
+      "permanent": true
+    },
+    {
+      "source": "/ide-isi-parcel-lebaran-murah",
+      "destination": "/blog/ide-isi-parcel-lebaran-murah",
+      "permanent": true
+    },
+    {
+      "source": "/ide-isi-parcel-lebaran-murah.html",
+      "destination": "/blog/ide-isi-parcel-lebaran-murah",
+      "permanent": true
+    },
+    {
+      "source": "/cara-memesan-parcel-lebaran-murah",
+      "destination": "/blog/cara-memesan-parcel-lebaran-murah",
+      "permanent": true
+    },
+    {
+      "source": "/cara-memesan-parcel-lebaran-murah.html",
+      "destination": "/blog/cara-memesan-parcel-lebaran-murah",
+      "permanent": true
+    },
+    {
       "source": "/blog/:slug.html",
       "destination": "/blog/:slug",
       "permanent": true
