@@ -146,9 +146,33 @@
   </url>
   <url>
     <loc>https://www.parcellebaran.web.id/blog</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.parcellebaran.web.id/blog/parcel-lebaran-sederhana</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.parcellebaran.web.id/blog/ide-parcel-lebaran-sederhana</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://www.parcellebaran.web.id/blog/cara-membuat-parcel-lebaran-sederhana</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://www.parcellebaran.web.id/blog/harga-parcel-lebaran-sederhana</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
   </url>
   <url>
     <loc>https://www.parcellebaran.web.id/blog/parcel-lebaran-murah</loc>

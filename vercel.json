@@ -418,6 +418,46 @@
       "permanent": true
     },
     {
+      "source": "/parcel-lebaran-sederhana",
+      "destination": "/blog/parcel-lebaran-sederhana",
+      "permanent": true
+    },
+    {
+      "source": "/parcel-lebaran-sederhana.html",
+      "destination": "/blog/parcel-lebaran-sederhana",
+      "permanent": true
+    },
+    {
+      "source": "/ide-parcel-lebaran-sederhana",
+      "destination": "/blog/ide-parcel-lebaran-sederhana",
+      "permanent": true
+    },
+    {
+      "source": "/ide-parcel-lebaran-sederhana.html",
+      "destination": "/blog/ide-parcel-lebaran-sederhana",
+      "permanent": true
+    },
+    {
+      "source": "/cara-membuat-parcel-lebaran-sederhana",
+      "destination": "/blog/cara-membuat-parcel-lebaran-sederhana",
+      "permanent": true
+    },
+    {
+      "source": "/cara-membuat-parcel-lebaran-sederhana.html",
+      "destination": "/blog/cara-membuat-parcel-lebaran-sederhana",
+      "permanent": true
+    },
+    {
+      "source": "/harga-parcel-lebaran-sederhana",
+      "destination": "/blog/harga-parcel-lebaran-sederhana",
+      "permanent": true
+    },
+    {
+      "source": "/harga-parcel-lebaran-sederhana.html",
+      "destination": "/blog/harga-parcel-lebaran-sederhana",
+      "permanent": true
+    },
+    {
       "source": "/blog/:slug.html",
       "destination": "/blog/:slug",
       "permanent": true
