@@ -9032,3 +9032,7 @@ main {
   gap: 8px !important;
   flex-wrap: nowrap !important;
 }
+
+
+/* 6. HERO TRUST PILL BAR (Glassmorphic High-Contrast Luxury Strip) */
+.hero-trust-pill-group{width:fit-content;max-width:100%;padding:9px 18px;border-radius:999px;background:rgba(13,36,56,.84);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid rgba(245,215,150,.45);box-shadow:0 12px 32px rgba(8,22,36,.36),inset 0 1px 0 rgba(255,255,255,.14)}.hero-trust-pill{display:inline-flex;align-items:center;gap:8px;padding:5px 13px;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);color:#fff;font-size:.86rem;font-weight:600;letter-spacing:.01em;line-height:1.25;transition:transform .2s ease,background-color .2s ease,border-color .2s ease}.hero-trust-pill:hover{transform:translateY(-1px);background:rgba(255,255,255,.15);border-color:rgba(245,215,150,.55)}.hero-trust-pill i,.hero-trust-pill .text-gold{color:#F5D796!important;font-size:.96rem;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0}.hero-trust-dot{color:rgba(245,215,150,.72);font-weight:700;font-size:.9rem;line-height:1;user-select:none}@media (max-width:767.98px){.hero-trust-pill-group{border-radius:18px;padding:10px 12px}.hero-trust-pill{padding:5px 11px;font-size:.8rem;gap:6px}}
