@@ -498,6 +498,16 @@
       "permanent": true
     },
     {
+      "source": "/biaya-kirim-parcel-lebaran-multi-alamat",
+      "destination": "/blog/biaya-kirim-parcel-lebaran-multi-alamat",
+      "permanent": true
+    },
+    {
+      "source": "/biaya-kirim-parcel-lebaran-multi-alamat.html",
+      "destination": "/blog/biaya-kirim-parcel-lebaran-multi-alamat",
+      "permanent": true
+    },
+    {
       "source": "/blog/:slug.html",
       "destination": "/blog/:slug",
       "permanent": true
