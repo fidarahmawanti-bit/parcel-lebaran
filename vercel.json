@@ -458,6 +458,46 @@
       "permanent": true
     },
     {
+      "source": "/parcel-lebaran-anak",
+      "destination": "/blog/parcel-lebaran-anak",
+      "permanent": true
+    },
+    {
+      "source": "/parcel-lebaran-anak.html",
+      "destination": "/blog/parcel-lebaran-anak",
+      "permanent": true
+    },
+    {
+      "source": "/ide-isi-parcel-lebaran-anak",
+      "destination": "/blog/ide-isi-parcel-lebaran-anak",
+      "permanent": true
+    },
+    {
+      "source": "/ide-isi-parcel-lebaran-anak.html",
+      "destination": "/blog/ide-isi-parcel-lebaran-anak",
+      "permanent": true
+    },
+    {
+      "source": "/parcel-lebaran-anak-berdasarkan-usia",
+      "destination": "/blog/parcel-lebaran-anak-berdasarkan-usia",
+      "permanent": true
+    },
+    {
+      "source": "/parcel-lebaran-anak-berdasarkan-usia.html",
+      "destination": "/blog/parcel-lebaran-anak-berdasarkan-usia",
+      "permanent": true
+    },
+    {
+      "source": "/harga-parcel-lebaran-anak",
+      "destination": "/blog/harga-parcel-lebaran-anak",
+      "permanent": true
+    },
+    {
+      "source": "/harga-parcel-lebaran-anak.html",
+      "destination": "/blog/harga-parcel-lebaran-anak",
+      "permanent": true
+    },
+    {
       "source": "/blog/:slug.html",
       "destination": "/blog/:slug",
       "permanent": true
