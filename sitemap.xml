@@ -146,9 +146,33 @@
   </url>
   <url>
     <loc>https://www.parcellebaran.web.id/blog</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.parcellebaran.web.id/blog/panduan-memilih-kardus-parcel-lebaran</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.parcellebaran.web.id/blog/cara-menentukan-ukuran-kardus-parcel-lebaran</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://www.parcellebaran.web.id/blog/bahan-kardus-parcel-lebaran</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://www.parcellebaran.web.id/blog/kardus-parcel-lebaran-custom</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
   </url>
   <url>
     <loc>https://www.parcellebaran.web.id/blog/biaya-kirim-parcel-lebaran-multi-alamat</loc>
