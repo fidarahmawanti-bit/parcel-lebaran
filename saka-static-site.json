@@ -1,0 +1,8 @@
+{
+  "domain": "parcellebaran.web.id",
+  "name": "Parcel Lebaran",
+  "products": "paket",
+  "catalog": "paket.html",
+  "blog": "blog.html",
+  "stylesheet": "/assets/css/style.css"
+}
