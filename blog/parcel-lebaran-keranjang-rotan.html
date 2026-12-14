@@ -71,6 +71,248 @@
   <link rel="stylesheet" href="../assets/css/bootstrap.min.css">
   <link rel="stylesheet" href="../assets/css/bootstrap-icons.min.css">
   <link rel="stylesheet" href="../assets/css/style.min.css?v=20261201h">
+  <style>
+    /* Page-scoped responsive spacing adjustments only (preserves text, colors, fonts, borders, and structure) */
+    #main-content .page-header-simple {
+      padding: clamp(1.35rem, 3vw, 2.2rem) 0 clamp(1.15rem, 2.5vw, 1.7rem) !important;
+    }
+
+    #main-content .page-header-simple .custom-breadcrumb {
+      margin-bottom: clamp(0.4rem, 1vw, 0.65rem) !important;
+      line-height: 1.45;
+    }
+
+    #main-content .page-header-simple h1 {
+      line-height: 1.28 !important;
+      margin-bottom: clamp(0.6rem, 1.4vw, 0.9rem) !important;
+    }
+
+    #main-content .page-header-simple .border-bottom {
+      gap: 0.45rem 1.05rem !important;
+      row-gap: 0.45rem !important;
+      column-gap: 1.05rem !important;
+      padding-bottom: clamp(0.6rem, 1.4vw, 0.85rem) !important;
+      line-height: 1.5;
+    }
+
+    #main-content > article.section-py {
+      padding-top: clamp(1.4rem, 3vw, 2.4rem) !important;
+      padding-bottom: clamp(1.9rem, 3.8vw, 2.85rem) !important;
+    }
+
+    #main-content .direct-answer-box {
+      margin: 0 0 clamp(1.4rem, 2.8vw, 1.9rem) 0 !important;
+    }
+
+    #main-content .direct-answer-box + .article-image-figure {
+      margin-top: 0 !important;
+      margin-bottom: clamp(1.4rem, 2.8vw, 1.9rem) !important;
+    }
+
+    #main-content .article-content .article-image-figure {
+      margin: clamp(1.4rem, 2.8vw, 1.9rem) 0 !important;
+    }
+
+    #main-content .article-image-caption {
+      margin-top: clamp(0.5rem, 1.2vw, 0.65rem) !important;
+      line-height: 1.55 !important;
+      padding: 0 clamp(0.25rem, 1vw, 0.65rem) !important;
+    }
+
+    #main-content #toc.article-toc {
+      padding: clamp(1rem, 2.2vw, 1.4rem) clamp(1.1rem, 2.6vw, 1.6rem) !important;
+      margin-bottom: clamp(1.4rem, 2.8vw, 1.9rem) !important;
+    }
+
+    #main-content #toc.article-toc h2 {
+      margin-bottom: clamp(0.6rem, 1.3vw, 0.8rem) !important;
+      line-height: 1.4;
+    }
+
+    #main-content #toc.article-toc ul {
+      gap: 0.3rem !important;
+    }
+
+    #main-content #toc.article-toc li {
+      margin-bottom: 0 !important;
+    }
+
+    #main-content #toc.article-toc li a {
+      padding: 0.28rem 0.45rem !important;
+      line-height: 1.45 !important;
+    }
+
+    #main-content .article-content > section {
+      margin-top: 0 !important;
+      margin-bottom: clamp(1.65rem, 3.2vw, 2.25rem) !important;
+    }
+
+    #main-content .article-content > section > h2:first-child {
+      margin-top: 0 !important;
+    }
+
+    #main-content .article-content h2 {
+      line-height: 1.32 !important;
+      margin-bottom: clamp(0.7rem, 1.5vw, 0.9rem) !important;
+    }
+
+    #main-content .article-content h3 {
+      line-height: 1.38 !important;
+      margin-top: clamp(1.25rem, 2.2vw, 1.6rem) !important;
+      margin-bottom: clamp(0.45rem, 1.1vw, 0.6rem) !important;
+    }
+
+    #main-content .article-content p:not(.mb-0):not(.mb-4) {
+      line-height: 1.72 !important;
+      margin-bottom: clamp(0.9rem, 1.8vw, 1.1rem) !important;
+    }
+
+    #main-content .article-content ul,
+    #main-content .article-content ol {
+      margin-bottom: clamp(0.95rem, 1.9vw, 1.2rem) !important;
+      padding-left: clamp(1.15rem, 2.2vw, 1.4rem) !important;
+    }
+
+    #main-content .article-content li {
+      line-height: 1.68 !important;
+      margin-bottom: 0.45rem !important;
+    }
+
+    #main-content .article-content li:last-child {
+      margin-bottom: 0 !important;
+    }
+
+    #main-content .article-content .article-table-card {
+      margin: clamp(1.2rem, 2.4vw, 1.6rem) 0 clamp(1.3rem, 2.6vw, 1.7rem) !important;
+    }
+
+    #main-content .article-content .article-table thead th {
+      padding: clamp(0.7rem, 1.4vw, 0.9rem) clamp(0.85rem, 1.8vw, 1.05rem) !important;
+      line-height: 1.45;
+    }
+
+    #main-content .article-content .article-table tbody td {
+      padding: clamp(0.68rem, 1.3vw, 0.85rem) clamp(0.85rem, 1.8vw, 1.05rem) !important;
+      line-height: 1.58;
+    }
+
+    #main-content .article-content [style*="border-left: 4px solid #153B5B"] {
+      margin: clamp(1.15rem, 2.2vw, 1.45rem) 0 0 !important;
+      padding: clamp(0.9rem, 1.9vw, 1.05rem) clamp(1rem, 2.3vw, 1.3rem) !important;
+    }
+
+    #main-content .article-content [style*="border-left: 4px solid #153B5B"] p {
+      margin: 0 !important;
+      line-height: 1.6 !important;
+    }
+
+    #main-content .article-content > section > *:last-child,
+    #main-content .article-content > section > p:last-child:not(.mb-0):not(.mb-4) {
+      margin-bottom: 0 !important;
+    }
+
+    #main-content #pertanyaan-umum-parcel-rotan {
+      margin-top: clamp(1.65rem, 3.2vw, 2.25rem) !important;
+      padding-top: clamp(1.5rem, 3vw, 2.15rem) !important;
+    }
+
+    #main-content #faqAccordionRotan {
+      margin: clamp(1rem, 2.1vw, 1.35rem) 0 0 !important;
+      gap: clamp(0.6rem, 1.3vw, 0.75rem) !important;
+    }
+
+    #main-content #faqAccordionRotan .faq-item {
+      margin-bottom: 0 !important;
+    }
+
+    #main-content #faqAccordionRotan .faq-question {
+      padding: clamp(0.85rem, 1.7vw, 1rem) clamp(1rem, 2.2vw, 1.25rem) !important;
+      line-height: 1.48 !important;
+    }
+
+    #main-content #faqAccordionRotan .faq-answer,
+    #main-content #faqAccordionRotan .faq-answer.show {
+      padding: 0 !important;
+    }
+
+    #main-content #faqAccordionRotan .faq-answer p {
+      padding: clamp(0.85rem, 1.7vw, 1.05rem) clamp(1rem, 2.2vw, 1.25rem) !important;
+      margin: 0 !important;
+      line-height: 1.68 !important;
+    }
+
+    #main-content #kesimpulan {
+      margin-top: clamp(1.65rem, 3.2vw, 2.25rem) !important;
+      margin-bottom: 0 !important;
+    }
+
+    #main-content .article-content > .rounded-4.text-center {
+      margin-top: clamp(1.75rem, 3.4vw, 2.35rem) !important;
+      padding: clamp(1.45rem, 3.2vw, 2.25rem) clamp(1.2rem, 3vw, 2.15rem) !important;
+    }
+
+    #main-content .article-content > .rounded-4.text-center .badge {
+      margin-bottom: 0.7rem !important;
+      line-height: 1.35;
+    }
+
+    #main-content .article-content > .rounded-4.text-center h3 {
+      margin-top: 0 !important;
+      margin-bottom: 0.65rem !important;
+      line-height: 1.38 !important;
+    }
+
+    #main-content .article-content > .rounded-4.text-center p {
+      margin-bottom: clamp(1.1rem, 2.2vw, 1.4rem) !important;
+      line-height: 1.68 !important;
+    }
+
+    #main-content .article-content > .rounded-4.text-center .d-flex {
+      gap: 0.65rem 0.85rem !important;
+    }
+
+    #main-content > section.section-py.pt-0 {
+      padding-bottom: clamp(1.75rem, 3.5vw, 2.5rem) !important;
+    }
+
+    #main-content > section.section-py.pt-0 .mb-4 {
+      margin-bottom: clamp(1rem, 2.1vw, 1.4rem) !important;
+    }
+
+    #main-content > section.section-py.pt-0 .blog-card-body {
+      padding: clamp(1rem, 2vw, 1.25rem) !important;
+    }
+
+    #main-content > section.section-py.pt-0 .blog-meta {
+      margin-bottom: 0.5rem !important;
+      line-height: 1.45;
+    }
+
+    #main-content > section.section-py.pt-0 .blog-card-body h3.h5 {
+      margin-bottom: 0.55rem !important;
+      line-height: 1.4 !important;
+    }
+
+    #main-content > section.section-py.pt-0 .blog-card-body p {
+      margin-bottom: 0.85rem !important;
+      line-height: 1.62 !important;
+    }
+
+    #main-content #author-bio .author-bio-card {
+      margin-top: 0 !important;
+      padding: clamp(1.2rem, 2.5vw, 1.75rem) !important;
+      gap: clamp(1rem, 2.3vw, 1.5rem) !important;
+    }
+
+    #main-content #author-bio .author-bio-header {
+      margin-bottom: 0.65rem !important;
+    }
+
+    #main-content #author-bio .author-bio-desc {
+      margin-bottom: 0.9rem !important;
+      line-height: 1.7 !important;
+    }
+  </style>
 
   <!-- JSON-LD Structured Data Schema -->
   <script type="application/ld+json">
