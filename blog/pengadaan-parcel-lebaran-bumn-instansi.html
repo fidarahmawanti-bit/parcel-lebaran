@@ -102,20 +102,26 @@
       padding-bottom: clamp(1.9rem, 3.8vw, 2.85rem) !important;
     }
 
-    #main-content .article-lead {
-      margin: 0 0 14pt 0 !important;
-      padding: 0 !important;
+    #main-content .direct-answer-box {
+      margin: 0 0 16pt 0 !important;
+      padding: clamp(1.25rem, 2.8vw, 1.75rem) clamp(1.25rem, 3.2vw, 2rem) !important;
     }
 
-    #main-content .article-lead p {
+    #main-content .direct-answer-box h2 {
+      font-family: var(--font-main) !important;
+      font-size: 16pt !important;
+      line-height: 1.5 !important;
+      margin: 0 0 6pt 0 !important;
+    }
+
+    #main-content .direct-answer-box p {
       font-family: var(--font-main) !important;
       font-size: 12pt !important;
       line-height: 1.5 !important;
       margin-bottom: 6pt !important;
-      color: var(--text) !important;
     }
 
-    #main-content .article-lead p:last-child {
+    #main-content .direct-answer-box p:last-child {
       margin-bottom: 0 !important;
     }
 
@@ -371,7 +377,7 @@
         margin-bottom: 6pt !important;
       }
 
-      #main-content .article-lead p,
+      #main-content .direct-answer-box p,
       #main-content .article-content,
       #main-content .article-content p,
       #main-content .article-content li,
@@ -380,6 +386,7 @@
         line-height: 1.5 !important;
       }
 
+      #main-content .direct-answer-box h2,
       #main-content .article-content h2,
       #main-content .article-content h2.h3,
       #main-content #toc.article-toc h2 {
@@ -471,7 +478,7 @@
         "@type": "SpeakableSpecification",
         "cssSelector": [
           "h1",
-          ".article-lead"
+          ".direct-answer-box"
         ]
       }
     },
@@ -642,12 +649,12 @@
     <article class="section-py">
       <div class="container" style="max-width: 900px;">
 
-        <!-- Paragraf Pembuka Artikel -->
-        <div class="article-lead">
-          <p>Pengadaan parcel Lebaran BUMN membutuhkan vendor terpercaya, pilihan paket sesuai anggaran, dokumen transaksi lengkap, serta proses produksi dan pengiriman yang terkoordinasi.</p>
-          <p>Pengadaan parcel Lebaran BUMN merupakan proses pemesanan bingkisan Idulfitri untuk kebutuhan perusahaan dengan memperhatikan kualitas produk, kesesuaian anggaran, administrasi, dan ketepatan pengiriman.</p>
-          <p>Bagi PIC pengadaan, memilih vendor bukan hanya tentang mendapatkan parcel dengan harga sesuai anggaran.</p>
-          <p>Vendor juga perlu memahami kebutuhan pesanan dalam jumlah besar, menyediakan pilihan kemasan khusus, serta membantu menyiapkan dokumen transaksi yang diperlukan perusahaan.</p>
+        <!-- Direct Answer Box (AEO) -->
+        <div class="direct-answer-box rounded-4 border border-primary-subtle" style="background: #f0f7fc;">
+          <h2 class="text-uppercase fw-bold text-primary" style="letter-spacing: 0.5px;">
+            <i class="bi bi-check2-circle me-1" aria-hidden="true"></i> Jawaban Singkat Pengadaan Parcel Lebaran BUMN
+          </h2>
+          <p class="text-navy-900 fw-medium">Pengadaan parcel Lebaran BUMN dilakukan dengan memilih vendor terpercaya yang siap menangani pesanan besar, menyediakan paket sesuai anggaran dan kemasan khusus, serta melengkapi dokumen transaksi resmi. Pastikan jadwal produksi, kualitas isi, dan koordinasi pengiriman disepakati sejak awal agar distribusi berjalan tertib dan tepat waktu.</p>
         </div>
 
         <!-- Gambar Pertama (Gambar Utama) -->
