@@ -78,8 +78,8 @@
     }
 
     #main-content .page-header-simple .custom-breadcrumb {
-      margin-bottom: clamp(0.4rem, 1vw, 0.65rem) !important;
-      line-height: 1.45 !important;
+      margin-bottom: 6pt !important;
+      line-height: 1.5 !important;
     }
 
     #main-content .page-header-simple h1 {
@@ -98,40 +98,40 @@
     }
 
     #main-content > article.section-py {
-      padding-top: clamp(1.45rem, 3vw, 2.35rem) !important;
-      padding-bottom: clamp(1.9rem, 3.8vw, 2.85rem) !important;
+      padding-top: clamp(1.35rem, 2.8vw, 2.15rem) !important;
+      padding-bottom: clamp(1.85rem, 3.6vw, 2.75rem) !important;
     }
 
     #main-content .direct-answer-box {
-      margin: 0 0 16pt 0 !important;
-      padding: clamp(0.95rem, 2.2vw, 1.3rem) clamp(1.05rem, 2.6vw, 1.55rem) !important;
+      margin: 0 0 14pt 0 !important;
+      padding: clamp(1rem, 2.2vw, 1.35rem) clamp(1.1rem, 2.6vw, 1.55rem) !important;
     }
 
     #main-content .direct-answer-box h2 {
       display: flex !important;
       align-items: flex-start !important;
-      gap: 0.45rem !important;
+      gap: 0.5rem !important;
       font-family: var(--font-main) !important;
-      font-size: 1.05rem !important;
+      font-size: 16pt !important;
       font-weight: 700 !important;
-      line-height: 1.38 !important;
+      line-height: 1.5 !important;
       letter-spacing: -0.01em !important;
-      margin: 0 0 0.45rem 0 !important;
+      margin: 0 0 6pt 0 !important;
     }
 
     #main-content .direct-answer-box h2 i {
-      font-size: 1.05rem !important;
+      font-size: 15pt !important;
       line-height: 1 !important;
-      margin-top: 0.16em !important;
+      margin-top: 0.24em !important;
       flex-shrink: 0;
     }
 
     #main-content .direct-answer-box p {
       font-family: var(--font-main) !important;
-      font-size: 0.93rem !important;
-      line-height: 1.58 !important;
+      font-size: 12pt !important;
+      line-height: 1.5 !important;
       color: #213240 !important;
-      margin-bottom: 0.5rem !important;
+      margin-bottom: 6pt !important;
     }
 
     #main-content .direct-answer-box p:last-child {
@@ -139,13 +139,19 @@
     }
 
     #main-content .article-image-figure {
-      margin: 16pt 0 !important;
+      margin: 14pt 0 !important;
       text-align: center !important;
     }
 
     #main-content .article-image-frame {
       position: relative !important;
       overflow: hidden !important;
+    }
+
+    #main-content .article-image-frame-supporting {
+      max-width: 700px;
+      margin-left: auto;
+      margin-right: auto;
     }
 
     #main-content .article-image-frame img {
@@ -179,12 +185,13 @@
       font-size: 12pt !important;
       line-height: 1.5 !important;
       margin-top: 6pt !important;
+      margin-bottom: 0 !important;
       padding: 0 clamp(0.25rem, 1vw, 0.65rem) !important;
     }
 
     #main-content #toc.article-toc {
-      padding: clamp(1rem, 2.2vw, 1.4rem) clamp(1.1rem, 2.6vw, 1.6rem) !important;
-      margin-bottom: 18pt !important;
+      padding: clamp(1rem, 2.2vw, 1.35rem) clamp(1.1rem, 2.6vw, 1.55rem) !important;
+      margin-bottom: 16pt !important;
     }
 
     #main-content #toc.article-toc h2 {
@@ -195,7 +202,7 @@
     }
 
     #main-content #toc.article-toc ul {
-      gap: 0.3rem !important;
+      gap: 0 !important;
     }
 
     #main-content #toc.article-toc li {
@@ -210,9 +217,15 @@
     }
 
     #main-content #toc.article-toc li a {
-      padding: 0.28rem 0.45rem !important;
+      padding: 0.12rem 0.35rem !important;
       font-size: 12pt !important;
       line-height: 1.5 !important;
+    }
+
+    #main-content #toc.article-toc li a::before {
+      font-size: 12pt !important;
+      line-height: 1.5 !important;
+      margin-right: 0.45rem !important;
     }
 
     #main-content .article-content,
@@ -228,12 +241,13 @@
     }
 
     #main-content .article-content p {
+      margin-top: 0 !important;
       margin-bottom: 6pt !important;
     }
 
     #main-content .article-content > section {
       margin-top: 0 !important;
-      margin-bottom: 18pt !important;
+      margin-bottom: 16pt !important;
     }
 
     #main-content .article-content > section > h2:first-child {
@@ -275,12 +289,32 @@
     }
 
     #main-content .article-content .article-table-card {
-      margin: 12pt 0 !important;
+      margin: 12pt 0 14pt 0 !important;
+    }
+
+    #main-content .article-content .article-table-card .table-responsive {
+      margin: 0 !important;
+      border: none !important;
+      border-radius: 0 !important;
+      box-shadow: none !important;
+    }
+
+    #main-content .article-content .article-table {
+      min-width: 100% !important;
+    }
+
+    #main-content .article-content .article-table td strong {
+      white-space: normal !important;
+    }
+
+    #main-content .article-content .article-table thead th:first-child,
+    #main-content .article-content .article-table tbody td:first-child {
+      width: 26%;
     }
 
     #main-content .article-content .article-table thead th,
     #main-content .article-content .article-table tbody td {
-      padding: clamp(0.65rem, 1.4vw, 0.88rem) clamp(0.85rem, 1.8vw, 1.05rem) !important;
+      padding: clamp(0.65rem, 1.4vw, 0.85rem) clamp(0.85rem, 1.8vw, 1.05rem) !important;
     }
 
     #main-content .article-content blockquote.baca-juga-box {
@@ -288,8 +322,8 @@
       border: none !important;
       border-left: 4px solid #153B5B !important;
       border-radius: 0.75rem !important;
-      padding: clamp(0.9rem, 1.9vw, 1.05rem) clamp(1rem, 2.3vw, 1.3rem) !important;
-      margin: clamp(1.15rem, 2.2vw, 1.45rem) 0 0 !important;
+      padding: clamp(0.85rem, 1.8vw, 1.05rem) clamp(1rem, 2.2vw, 1.25rem) !important;
+      margin: 12pt 0 6pt 0 !important;
     }
 
     #main-content .article-content blockquote.baca-juga-box p {
@@ -307,13 +341,13 @@
     }
 
     #main-content #pertanyaan-umum-custom-corporate-hampers {
-      margin-top: 18pt !important;
-      padding-top: 18pt !important;
+      margin-top: 16pt !important;
+      padding-top: 16pt !important;
     }
 
     #main-content #faqAccordionCustom {
       margin: 10pt 0 0 !important;
-      gap: 0.55rem !important;
+      gap: 6pt !important;
     }
 
     #main-content #faqAccordionCustom .faq-item {
@@ -322,9 +356,14 @@
 
     #main-content #faqAccordionCustom .faq-question {
       font-family: var(--font-main) !important;
-      font-size: 0.95rem !important;
-      line-height: 1.42 !important;
-      padding: 0.85rem 1.15rem !important;
+      font-size: 12pt !important;
+      font-weight: 700 !important;
+      line-height: 1.5 !important;
+      padding: clamp(0.75rem, 1.6vw, 0.92rem) clamp(0.95rem, 2.2vw, 1.15rem) !important;
+    }
+
+    #main-content #faqAccordionCustom .faq-question i:first-child {
+      flex-shrink: 0;
     }
 
     #main-content #faqAccordionCustom .faq-answer,
@@ -333,25 +372,27 @@
     }
 
     #main-content #faqAccordionCustom .faq-answer p {
-      padding: 0.85rem 1.15rem 0 !important;
-      margin-bottom: 0 !important;
+      padding: 0 clamp(0.95rem, 2.2vw, 1.15rem) !important;
+      margin-top: 0 !important;
+      margin-bottom: 6pt !important;
       font-family: var(--font-main) !important;
-      font-size: 0.92rem !important;
-      line-height: 1.55 !important;
+      font-size: 12pt !important;
+      line-height: 1.5 !important;
     }
 
-    #main-content #faqAccordionCustom .faq-answer p + p {
-      padding-top: 0.5rem !important;
+    #main-content #faqAccordionCustom .faq-answer p:first-child {
+      padding-top: clamp(0.75rem, 1.6vw, 0.9rem) !important;
     }
 
     #main-content #faqAccordionCustom .faq-answer p:last-child {
-      padding-bottom: 0.95rem !important;
+      padding-bottom: clamp(0.8rem, 1.7vw, 0.95rem) !important;
+      margin-bottom: 0 !important;
     }
 
     #main-content .article-content .cta-box-custom {
       background: #f0f7fc !important;
       border-color: #cfe2f3 !important;
-      margin-top: 18pt !important;
+      margin-top: 16pt !important;
       margin-bottom: 0 !important;
       padding: clamp(1.25rem, 2.8vw, 1.85rem) !important;
     }
@@ -361,21 +402,25 @@
       margin-bottom: 6pt !important;
       font-family: var(--font-main) !important;
       font-size: 10.5pt !important;
-      line-height: 1.3 !important;
+      line-height: 1.5 !important;
     }
 
     #main-content .article-content .cta-box-custom h3 {
       margin-top: 0 !important;
       margin-bottom: 6pt !important;
       font-size: 14pt !important;
-      line-height: 1.45 !important;
+      line-height: 1.5 !important;
     }
 
     #main-content .article-content .cta-box-custom p {
-      margin-bottom: 10pt !important;
+      font-size: 12pt !important;
+      line-height: 1.5 !important;
+      margin-bottom: 6pt !important;
     }
 
     #main-content .article-content .cta-box-custom .d-flex {
+      margin-top: 0 !important;
+      padding-top: 4pt !important;
       gap: 0.75rem !important;
     }
 
@@ -396,6 +441,16 @@
       gap: clamp(1rem, 2.3vw, 1.5rem) !important;
     }
 
+    @media (max-width: 767.98px) {
+      #main-content .article-image-frame-supporting {
+        max-width: 100% !important;
+      }
+
+      #main-content .article-content .article-table {
+        min-width: 520px !important;
+      }
+    }
+
     @media (max-width: 575.98px) {
       #main-content .page-header-simple h1 {
         font-size: 18pt !important;
@@ -404,23 +459,28 @@
       }
 
       #main-content .direct-answer-box {
-        padding: 0.95rem 1.05rem !important;
+        padding: 1rem 1.05rem !important;
       }
 
       #main-content .direct-answer-box h2 {
-        font-size: 0.95rem !important;
-        line-height: 1.38 !important;
-        margin-bottom: 0.38rem !important;
+        font-size: 16pt !important;
+        line-height: 1.5 !important;
+        margin: 0 0 6pt 0 !important;
       }
 
       #main-content .direct-answer-box h2 i {
-        font-size: 0.96rem !important;
-        margin-top: 0.15em !important;
+        font-size: 15pt !important;
+        margin-top: 0.24em !important;
       }
 
       #main-content .direct-answer-box p {
-        font-size: 0.87rem !important;
-        line-height: 1.55 !important;
+        font-size: 12pt !important;
+        line-height: 1.5 !important;
+        margin-bottom: 6pt !important;
+      }
+
+      #main-content .direct-answer-box p:last-child {
+        margin-bottom: 0 !important;
       }
 
       #main-content .article-content,
@@ -432,9 +492,31 @@
       #main-content .article-content .article-table td,
       #main-content #toc.article-toc li,
       #main-content #toc.article-toc li a,
-      #main-content .article-image-caption {
+      #main-content .article-image-caption,
+      #main-content #faqAccordionCustom .faq-question,
+      #main-content #faqAccordionCustom .faq-answer p {
         font-size: 12pt !important;
         line-height: 1.5 !important;
+      }
+
+      #main-content .article-content p,
+      #main-content .article-content ul,
+      #main-content .article-content ol,
+      #main-content .article-content li,
+      #main-content #toc.article-toc li {
+        margin-bottom: 6pt !important;
+      }
+
+      #main-content .article-content li:last-child,
+      #main-content #toc.article-toc li:last-child,
+      #main-content #faqAccordionCustom .faq-answer p:last-child {
+        margin-bottom: 0 !important;
+      }
+
+      #main-content #toc.article-toc li a::before {
+        font-size: 12pt !important;
+        line-height: 1.5 !important;
+        margin-right: 0.45rem !important;
       }
 
       #main-content .article-content h2,
@@ -442,30 +524,37 @@
       #main-content #toc.article-toc h2 {
         font-size: 16pt !important;
         line-height: 1.5 !important;
+        margin-top: 14pt !important;
         margin-bottom: 6pt !important;
+      }
+
+      #main-content .article-content > section > h2:first-child,
+      #main-content #toc.article-toc h2 {
+        margin-top: 0 !important;
       }
 
       #main-content .article-content h3,
       #main-content .article-content h3.h4,
-      #main-content .article-content h3.h5 {
+      #main-content .article-content h3.h5,
+      #main-content .article-content .cta-box-custom h3 {
         font-size: 14pt !important;
         line-height: 1.5 !important;
+        margin-top: 12pt !important;
+        margin-bottom: 6pt !important;
       }
 
-      #main-content #faqAccordionCustom .faq-question {
-        font-size: 0.88rem !important;
-        line-height: 1.42 !important;
-        padding: 0.78rem 0.95rem !important;
+      #main-content .article-content .cta-box-custom h3 {
+        margin-top: 0 !important;
       }
 
-      #main-content #faqAccordionCustom .faq-answer p {
-        font-size: 0.85rem !important;
-        line-height: 1.5 !important;
-        padding: 0.75rem 0.95rem 0 !important;
+      #main-content .article-content blockquote.baca-juga-box {
+        padding: 0.85rem 1rem !important;
+        margin: 12pt 0 0 0 !important;
       }
 
-      #main-content #faqAccordionCustom .faq-answer p:last-child {
-        padding-bottom: 0.8rem !important;
+      #main-content .article-content .cta-box-custom .d-flex a.btn-custom {
+        width: 100%;
+        justify-content: center;
       }
 
       #main-content .article-image-domain-pill {
@@ -862,7 +951,7 @@
 
             <!-- Gambar Pendukung (Detail Teknik Branding) -->
             <figure class="article-image-figure">
-              <div class="article-image-frame rounded-4 border">
+              <div class="article-image-frame article-image-frame-supporting rounded-4 border">
                 <img src="../assets/images/teknik-branding-custom-corporate-hampers.jpg" alt="Detail teknik branding custom corporate hampers logo perusahaan mencakup sleeve full-color, hot stamping foil gold, dan grafir laser pada tumbler" class="img-fluid w-100" width="1152" height="864" loading="lazy" style="aspect-ratio: 4/3; object-fit: cover;">
                 <span class="article-image-domain-pill" aria-hidden="true">parcellebaran.web.id</span>
               </div>
