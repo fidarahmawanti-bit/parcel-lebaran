@@ -66,9 +66,27 @@
     });
 
     function checkPackageHash() {
+      const qParam = new URLSearchParams(window.location.search).get("q");
+      if (qParam && qParam.trim()) {
+        const q = qParam.trim().toLowerCase();
+        if (q.includes("custom")) {
+          window.location.replace("/paket/parcel-custom");
+          return;
+        }
+        let matched = 0;
+        packageCards.forEach(function (card) {
+          const parentItem = card.closest(".package-grid-item");
+          if (!parentItem) return;
+          const isMatch = (card.textContent || "").toLowerCase().includes(q);
+          parentItem.style.display = isMatch ? "block" : "none";
+          if (isMatch) matched++;
+        });
+        if (matched === 0) applyPackageFilter("all");
+        return;
+      }
       const hash = (window.location.hash || "").replace("#", "").toLowerCase();
       if (hash === "custom") {
-        window.location.replace("paket/parcel-custom.html");
+        window.location.replace("/paket/parcel-custom");
       } else if (hash === "korporat") {
         applyPackageFilter("spesial");
       } else if (hash && ["reguler", "spesial", "all"].includes(hash)) {
@@ -623,15 +641,15 @@
         const val = this.value.trim().toLowerCase();
         if (!val) return;
         if (val.includes("reguler") || val.includes("vip")) {
-          window.location.href = "paket.html#reguler";
+          window.location.href = "/paket#reguler";
         } else if (val.includes("spesial") || val.includes("fitrah")) {
-          window.location.href = "paket.html#spesial";
+          window.location.href = "/paket#spesial";
         } else if (val.includes("korporat") || val.includes("kantor") || val.includes("b2b")) {
-          window.location.href = "paket/parcel-korporat.html";
+          window.location.href = "/paket/parcel-korporat";
         } else if (val.includes("custom") || val.includes("mahabbah") || val.includes("budget")) {
-          window.location.href = "paket/parcel-custom.html";
+          window.location.href = "/paket/parcel-custom";
         } else {
-          window.location.href = "paket.html";
+          window.location.href = "/paket";
         }
       }
     });

@@ -7708,7 +7708,7 @@ textarea.form-control {
    ========================================================================== */
 .parcel-hero-centered {
   position: relative !important;
-  background: url('../images/bg-tentang-parcel-lebaran.jpg') center center / cover no-repeat !important;
+  background: url('../images/bg-tentang-parcel-lebaran.webp') center center / cover no-repeat !important;
   padding-top: clamp(4.5rem, 8vw, 7.5rem) !important;
   padding-bottom: clamp(4.5rem, 8vw, 7.5rem) !important;
   overflow: hidden !important;
