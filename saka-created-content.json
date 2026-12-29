@@ -1,6 +1,14 @@
 {
     "version": 1,
-    "products": {},
+    "products": {
+        "uji-saka-parcel-nirmala": {
+            "name": "[Uji SAKA] Parcel Nirmala",
+            "description": "Produk uji coba. Harga simulasi. Tidak dijual.\n\nTumbler hitam, kurma, dan kue kering tersusun rapi dalam kotak biru tua. Satu bingkisan untuk menemani waktu berbuka dan perjalanan ke kantor.",
+            "category": "Korporat",
+            "public_price": 215000,
+            "image": "/assets/images/isi-parcel-korporat-tumbler-kurma-kue.webp"
+        }
+    },
     "articles": {},
     "articleEdits": {
         "vendor-parcel-lebaran-antar-cabang": {
