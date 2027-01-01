@@ -7,6 +7,11 @@
             "category": "Korporat",
             "public_price": 215000,
             "image": "/assets/images/isi-parcel-korporat-tumbler-kurma-kue.webp"
+        },
+        "uji-saka-291226-parcel-kurma-dan-teh": {
+            "name": "Uji SAKA 291226 - Parcel Kurma dan Teh",
+            "description": "Entri pengujian katalog SAKA. Produk ini tidak tersedia untuk pemesanan.",
+            "category": "Parcel"
         }
     },
     "articles": {},
