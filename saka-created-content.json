@@ -10,7 +10,7 @@
         },
         "uji-saka-291226-parcel-kurma-dan-teh": {
             "name": "Uji SAKA 291226 - Parcel Kurma dan Teh",
-            "description": "Entri pengujian katalog SAKA. Produk ini tidak tersedia untuk pemesanan.",
+            "description": "Pengujian tambah dan edit produk melalui dashboard SAKA. Produk ini tidak tersedia untuk pemesanan.",
             "category": "Parcel"
         }
     },
